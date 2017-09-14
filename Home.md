@@ -52,3 +52,10 @@ It would be good if `trim_copy("some literal   ")` would work, but what should i
 ### How about a `trim_view` set of functions?
 
 We could specify `trim_copy` to always copy, and provide overloads for `string_view` and `const char*` that created `std::string` objects. We could then provide a set of `trim_view` functions that always return a `string_view` (and therefore only accepts `std::string`, `std::string_view` or `const char*` arguments).
+
+## Naming
+
+* Basic function: `trim`
+* Trim from start only: `trim_left` vs `ltrim` vs `trim_start`
+* Trim from end only: `trim_right` vs `rtrim` vs `trim_end`
+* Copying: `trim_copy`, `trim_left_copy` vs `trim_copy_left` vs `ltrim_copy` vs ???
