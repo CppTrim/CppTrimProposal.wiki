@@ -59,3 +59,7 @@ We could specify `trim_copy` to always copy, and provide overloads for `string_v
 * Trim from start only: `trim_left` vs `ltrim` vs `trim_start`
 * Trim from end only: `trim_right` vs `rtrim` vs `trim_end`
 * Copying: `trim_copy`, `trim_left_copy` vs `trim_copy_left` vs `ltrim_copy` vs ???
+
+## Concepts
+
+What C++-20 concepts do we need? Even looking at C++17, we need to think about whether we're supporting trimming of `vector`s or `list`s as well as `string`s, and containers of non-characters (with a suitable custom whitespace list or predicate). What constraints do we want to put on the list-of-whitespace-characters vs the "string" being trimmed?
